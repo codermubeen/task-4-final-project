@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dental Service</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Example overrides: adjust as needed */
+    .hero {
+      background: url('https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg');
+      color: #ffffff;
+      padding: 120px 0;
+      text-align: center;
+    }
+
+    .section-heading {
+      margin-bottom: 60px;
+    }
+
+    .opening-hours {
+      background: #ffffff;
+      padding: 40px 0;
+    }
+
+    .services .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .feedback {
+      background: #f8f9fa;
+      padding: 60px 0;
+    }
+
+    .consultants,
+    .features,
+    .blog {
+      padding: 60px 0;
+    }
+
+    .appointment-section {
+      background: #0b0c1a;
+      /* a dark background like image */
+      color: #ffffff;
+      padding: 60px 0;
+    }
+
+    .appointment-section .form-control,
+    .appointment-section .btn {
+      border-radius: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+    <div class="container">
+      <!-- logo -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <!-- replace src with your logo path if needed -->
+        <img src="https://preview.colorlib.com/theme/dentist/img/logo.png" alt="logo" width="160"
+          class="d-inline-block align-text-top">
+      </a>
+
+      <!-- toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- menu -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link px-3 fw-semibold active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3 fw-semibold" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link px-3 fw-semibold" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link px-3 fw-semibold" href="#">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link px-3 fw-semibold" href="#">Blog</a></li>
+          <li class="nav-item"><a class="nav-link px-3 fw-semibold" href="#">Contact</a></li>
+
+          <!-- appointment button -->
+          <li class="nav-item ms-lg-3">
+            <!-- using Bootstrap utilities for pill shape and spacing -->
+            <a class="btn btn-primary rounded-pill px-4 py-2 fw-semibold" href="#">Book Appointment</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+        <p class="lead">Don't look further, this is your dentist</p>
+      <h1 class="display-4">Authentic Dental Service</h1>
+      <a href="#appointment" class="btn btn-success btn-lg">Book An Appointment</a>
+    </div>
+  </section>
+
+  <!-- Opening Hours -->
+  <section class="opening-hours text-center">
+    <div class="container">
+      <h2 class="section-heading">Opening Hours</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Monday - Friday: 9:00 AM – 6:00 PM</li>
+            <li class="list-group-item">Saturday: 10:00 AM – 4:00 PM</li>
+            <li class="list-group-item">Sunday: Closed</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we offer / Services -->
+  <section class="services">
+    <div class="container">
+      <h2 class="section-heading text-center">What we Offer to our Customers</h2>
+      <div class="row">
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top" alt="Popular Use of the Internet">
+            <div class="card-body">
+              <h5 class="card-title">Popular Use Of The Internet</h5>
+              <p class="card-text">Some short description about the service etc.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top"
+              alt="Proin convallis">
+            <div class="card-body">
+              <h5 class="card-title">Proin convallis</h5>
+              <p class="card-text">Some short description about the service etc.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top"
+              alt="Duis sed dolore">
+            <div class="card-body">
+              <h5 class="card-title">Duis sed dolore</h5>
+              <p class="card-text">Some short description about the service etc.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top"
+              alt="A Branded Tooth Cartridge">
+            <div class="card-body">
+              <h5 class="card-title">A Branded Tooth Cartridge</h5>
+              <p class="card-text">Some short description about the service etc.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who we are / About -->
+  <section class="about text-light" style="background-color: #0b0c1a; padding: 60px 0;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="img-fluid rounded"
+            alt="About Us">
+        </div>
+        <div class="col-md-6">
+          <h2 class="section-heading">Who we are to Serve the nation</h2>
+          <p>Short descriptive text about your mission, vision, etc.</p>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-check-circle-fill text-success"></i> Expert Services</li>
+            <li><i class="bi bi-check-circle-fill text-success"></i> Great Support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback -->
+  <section class="feedback">
+    <div class="container">
+      <h2 class="section-heading text-center">Feedback from our real clients</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <p class="card-text">“Client testimonial text goes here. Very satisfied with dental service etc.”</p>
+            </div>
+            <div class="card-footer bg-white">
+              <div class="d-flex align-items-center">
+                <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="rounded-circle me-3"
+                  width="60" alt="Client 1">
+                <div>
+                  <h6 class="mb-0">Mark Alivo Wema</h6>
+                  <small class="text-muted">CEO at Example</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <p class="card-text">“Another testimonial…”</p>
+            </div>
+            <div class="card-footer bg-white">
+              <div class="d-flex align-items-center">
+                <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="rounded-circle me-3"
+                  width="60" alt="Client 2">
+                <div>
+                  <h6 class="mb-0">Jane Doe</h6>
+                  <small class="text-muted">Happy Patient</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <p class="card-text">“Yet another feedback…”</p>
+            </div>
+            <div class="card-footer bg-white">
+              <div class="d-flex align-items-center">
+                <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="rounded-circle me-3"
+                  width="60" alt="Client 3">
+                <div>
+                  <h6 class="mb-0">John Smith</h6>
+                  <small class="text-muted">Patient</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultants -->
+  <section class="consultants text-center">
+    <div class="container">
+      <h2 class="section-heading">Our Consultants</h2>
+      <div class="row justify-content-center">
+        <div class="col-sm-6 col-md-3 mb-4">
+          <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="img-fluid rounded-circle"
+            alt="Consultant 1">
+          <h5 class="mt-3">Dr. A</h5>
+          <p class="text-muted">Specialist</p>
+        </div>
+        <div class="col-sm-6 col-md-3 mb-4">
+          <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="img-fluid rounded-circle"
+            alt="Consultant 2">
+          <h5 class="mt-3">Dr. B</h5>
+          <p class="text-muted">Specialist</p>
+        </div>
+        <div class="col-sm-6 col-md-3 mb-4">
+          <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="img-fluid rounded-circle"
+            alt="Consultant 3">
+          <h5 class="mt-3">Dr. C</h5>
+          <p class="text-muted">Specialist</p>
+        </div>
+        <div class="col-sm-6 col-md-3 mb-4">
+          <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="img-fluid rounded-circle"
+            alt="Consultant 4">
+          <h5 class="mt-3">Dr. D</h5>
+          <p class="text-muted">Specialist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Unique -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-heading text-center">Features that make us unique</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="d-flex">
+            <div class="me-3">
+              <i class="bi bi-24-hours h2 text-success"></i>
+            </div>
+            <div>
+              <h5>24/7 Emergency</h5>
+              <p>Some text describing this feature.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="d-flex">
+            <div class="me-3">
+              <i class="bi bi-people h2 text-success"></i>
+            </div>
+            <div>
+              <h5>Expert Consultation</h5>
+              <p>Some text describing this feature.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="d-flex">
+            <div class="me-3">
+              <i class="bi bi-heart-pulse h2 text-success"></i>
+            </div>
+            <div>
+              <h5>Intensive Care</h5>
+              <p>Some text describing this feature.</p>
+            </div>
+          </div>
+        </div>
+        <!-- more features as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Form -->
+  <section id="appointment" class="appointment-section">
+    <div class="container">
+      <h2 class="section-heading text-center">Book an Appointment</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-6">
+          <form class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name">
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com">
+            </div>
+            <div class="col-md-6">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="text" class="form-control" id="phone" placeholder="Phone Number">
+            </div>
+            <div class="col-md-6">
+              <label for="service" class="form-label">Select Service</label>
+              <select id="service" class="form-select">
+                <option selected>Choose...</option>
+                <option>Cleaning</option>
+                <option>Orthodontics</option>
+                <option>Root Canal</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="date" class="form-label">Preferred Date</label>
+              <input type="date" class="form-control" id="date">
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Your Message"></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-success btn-lg">Confirm Booking</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / Latest News -->
+  <section class="blog">
+    <div class="container">
+      <h2 class="section-heading text-center">Latest From Our Blog</h2>
+      <div class="row">
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top" alt="Blog 1">
+            <div class="card-body">
+              <h5 class="card-title">Addiction When Gambling Becomes A Problem</h5>
+              <p class="card-text">Short excerpt or summary…</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">By Author / Date</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top" alt="Blog 2">
+            <div class="card-body">
+              <h5 class="card-title">Another Blog Post Title</h5>
+              <p class="card-text">Short excerpt or summary…</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">By Author / Date</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top" alt="Blog 3">
+            <div class="card-body">
+              <h5 class="card-title">Yet Another Blog Post</h5>
+              <p class="card-text">Short excerpt or summary…</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">By Author / Date</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card h-100">
+            <img src="https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg" class="card-img-top" alt="Blog 4">
+            <div class="card-body">
+              <h5 class="card-title">Fourth Blog Post Title</h5>
+              <p class="card-text">Short excerpt or summary…</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">By Author / Date</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-5">
+    <div class="container text-center">
+      <p>&copy; 2025 Your Dental Clinic. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
